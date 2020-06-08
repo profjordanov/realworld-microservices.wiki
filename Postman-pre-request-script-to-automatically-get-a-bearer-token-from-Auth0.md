@@ -1,4 +1,4 @@
-`
+```javascript
 const echoPostRequest = {
   url: 'https://<my url>.auth0.com/oauth/token',
   method: 'POST',
@@ -41,4 +41,4 @@ if (getToken === true) {
         }
     });
 }
-`
+```
